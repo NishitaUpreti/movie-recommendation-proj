@@ -1,0 +1,27 @@
+# Node
+node_modules/
+
+# Environment Variables
+.env
+
+# Logs
+logs
+*.log
+
+# OS Files
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Build Files
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Misc
+coverage/

@@ -15,7 +15,7 @@
     - Helps user make a list of the movies they have watched.
     - Provides them with their personal watchlist.
     - Helps them with recommendations.
-    - Allows to users to browse through the movies based on different filters which may include platforms, genres, popularity, actors ans such.  
+    - Allows to users to browse through the movies based on different filters which may include platforms, genres, actors ans such.  
 #Minimum Viable Product(MVP) Features:-
     - User registration and login
     - Search movies by name
@@ -28,8 +28,8 @@
     - Ticket bookings for movies currently in the theater.
     - buying the movie from out platform directly(like on google or youtube).
 #Out of Scope
-    - Streaming of movies trialers
     - Multilingual support
+    - Features like trending or popular based on data collected.
 #Success Metrics:-
     - 100 registered users
     - Average session longer than 5 minutes
